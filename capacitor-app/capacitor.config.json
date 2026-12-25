@@ -1,0 +1,10 @@
+{
+  "appId": "kr.asan.axmarathon",
+  "appName": "아산 AX 마라톤",
+  "webDir": "www",
+  "backgroundColor": "#070b16",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never", "scrollEnabled": false },
+  "plugins": { "SocialLogin": { "providers": { "google": true, "facebook": false, "apple": false, "twitter": false } } }
+}

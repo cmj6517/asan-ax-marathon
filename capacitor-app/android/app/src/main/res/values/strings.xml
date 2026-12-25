@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">아산 AX 마라톤</string>
+    <string name="title_activity_main">아산 AX 마라톤</string>
+    <string name="package_name">kr.asan.axmarathon</string>
+    <string name="custom_url_scheme">kr.asan.axmarathon</string>
+</resources>

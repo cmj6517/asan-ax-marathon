@@ -1,0 +1,10 @@
+아산 AX 마라톤에 사용한 외부 자료
+
+- three.js r160, MIT License, Copyright 2010-2023 three.js authors
+- Firebase JavaScript SDK, Apache License 2.0, Copyright Google LLC
+- MakeHuman 인체·의상·머리·피부 자료, CC0 1.0, Data Collection AB, Joel Palmius, Jonas Hauquier 외 (RehmanPolanski, culturalibre 포함)
+- ez-tree 일부 잎 사진과 나무껍질, MIT License, Copyright Daniel Greenheck. 나무껍질 원본: Poly Haven (CC0), TextureCan
+- Black Han Sans, IBM Plex Sans KR 글꼴, SIL Open Font License 1.1 (game/lib/fonts/LICENSE-*.txt)
+- 코스 경로 자료 © OpenStreetMap 기여자, Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright
+- Capacitor, MIT License, Copyright Drifty Co.
+- @capgo/capacitor-social-login, 라이선스 전문은 node_modules/@capgo/capacitor-social-login/LICENSE 참고
