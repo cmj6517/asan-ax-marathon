@@ -1,0 +1,4 @@
+capacitor-app/
+.git/
+.gitignore
+.vercelignore
